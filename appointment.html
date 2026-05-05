@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Book an appointment at Zafoor Clinic quickly with our secure, accessible online form."
+    />
+    <title>Book Appointment | Zafoor Clinic</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand" aria-label="Zafoor Clinic Home">
+          <span class="brand-mark" aria-hidden="true">+</span>
+          <span>Zafoor Clinic</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a class="active" href="appointment.html">Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content" class="section">
+      <div class="container page-head">
+        <p class="eyebrow">Book Appointment</p>
+        <h1>Schedule Your Visit in Minutes</h1>
+      </div>
+      <section class="section">
+        <div class="container appointment-layout">
+          <article class="card">
+            <p class="eyebrow">Why Book Online</p>
+            <h2>Premium Appointment Experience</h2>
+            <ul class="appointment-benefits">
+              <li>✓ Priority slot confirmation from our team.</li>
+              <li>✓ Reduced waiting time at clinic arrival.</li>
+              <li>✓ Specialist matching based on your concern.</li>
+              <li>✓ Easy reschedule support via phone.</li>
+            </ul>
+            <p class="appointment-note muted">
+              For urgent cases, call us directly at +91 89403 99403.
+            </p>
+          </article>
+
+          <div class="form-wrap card">
+            <form id="appointment-form" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="name">Full Name</label>
+                  <input id="name" name="name" type="text" required />
+                  <small class="error" aria-live="polite"></small>
+                </div>
+                <div class="field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" required />
+                  <small class="error" aria-live="polite"></small>
+                </div>
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" required />
+                  <small class="error" aria-live="polite"></small>
+                </div>
+                <div class="field">
+                  <label for="date">Date</label>
+                  <input id="date" name="date" type="date" required />
+                  <small class="error" aria-live="polite"></small>
+                </div>
+                <div class="field">
+                  <label for="time">Time</label>
+                  <input id="time" name="time" type="time" required />
+                  <small class="error" aria-live="polite"></small>
+                </div>
+                <div class="field">
+                  <label for="service">Service</label>
+                  <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option>General Consultation</option>
+                    <option>Pediatrics</option>
+                    <option>Dental Care</option>
+                    <option>Diagnostics</option>
+                    <option>Emergency Services</option>
+                  </select>
+                  <small class="error" aria-live="polite"></small>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Confirm Appointment
+              </button>
+              <p id="appointment-status" class="form-status" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container premium-banner">
+          <p class="eyebrow">Need Immediate Assistance?</p>
+          <h2>Our Care Team Is Ready to Guide You</h2>
+          <p class="muted">
+            Share your symptoms and preferred timing. We will connect you with
+            the right specialist for faster, safer care.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="contact.html">Contact the Clinic</a>
+            <a class="btn btn-secondary" href="services.html">View Services</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h2>Zafoor Clinic</h2>
+          <p>Your trusted neighborhood healthcare partner.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>+91 89403 99403</p>
+          <p>care@zafoorclinic.com</p>
+          <p>Wells St, Chennai, Tamil Nadu, India</p>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <p aria-label="Social media links">Facebook • Instagram • X</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; 2026 Zafoor Clinic. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/forms.js" defer></script>
+  </body>
+</html>

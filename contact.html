@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact Zafoor Clinic for appointments, inquiries, and directions."
+    />
+    <title>Contact | Zafoor Clinic</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header" id="top">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand" aria-label="Zafoor Clinic Home">
+          <span class="brand-mark" aria-hidden="true">+</span>
+          <span>Zafoor Clinic</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="section">
+      <div class="container page-head">
+        <p class="eyebrow">Contact Us</p>
+        <h1>We Are Here to Help You</h1>
+      </div>
+
+      <section class="section">
+        <div class="container grid cards-2">
+          <article class="card contact-highlight">
+            <h2>Clinic Information</h2>
+            <p><strong>Address:</strong> 12 Wells St, Chennai, Tamil Nadu, India </p>
+            <p><strong>Phone:</strong> +91 89403 99403</p>
+            <p><strong>Email:</strong> care@zafoorclinic.com</p>
+            <p><strong>Hours:</strong> Mon-Sat, 8:00 AM - 9:00 PM</p>
+            <p><strong>Emergency Support:</strong> +91 89403 99403 (24/7)</p>
+          </article>
+          <article class="card">
+            <h2>Find Us</h2>
+            <div class="map-wrap">
+              <iframe
+                title="Zafoor Clinic location map"
+                src="https://maps.app.goo.gl/1E4cBSgjMCQxm3aw5?g_st=ac"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <p class="fallback-text">
+                If the map does not load, search for "Zafoor Clinic Chennai"
+                in Google Maps.
+              </p>
+              <p>
+                <a
+                  class="btn btn-secondary"
+                  href="https://maps.app.goo.gl/1E4cBSgjMCQxm3aw5?g_st=ac"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open Directions in Google Maps
+                </a>
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container card">
+          <h2>Google Reviews</h2>
+          <p>
+            Patients trust Zafoor Clinic for compassionate care and clear medical guidance.
+            Your review helps more families find quality healthcare.
+          </p>
+
+          <div class="review-grid">
+            <article class="review-item">
+              <p class="review-stars" aria-label="5 star rating">★★★★★</p>
+              <p>"Very friendly staff and quick consultation. Highly recommend this clinic."</p>
+              <p class="review-author">- Priya S.</p>
+            </article>
+            <article class="review-item">
+              <p class="review-stars" aria-label="5 star rating">★★★★★</p>
+              <p>"Doctor explained everything clearly. Clean environment and good support."</p>
+              <p class="review-author">- Arjun K.</p>
+            </article>
+            <article class="review-item">
+              <p class="review-stars" aria-label="5 star rating">★★★★★</p>
+              <p>"Easy appointment booking and professional care. Great experience overall."</p>
+              <p class="review-author">- Meena R.</p>
+            </article>
+          </div>
+
+          <div class="review-actions">
+            <a
+              class="btn btn-primary"
+              href="https://search.google.com/local/writereview?placeid=ChIJN1t_tDeuEmsRUsoyG83frY4"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Write a Google Review
+            </a>
+            <a
+              class="btn btn-secondary"
+              href="https://www.google.com/maps/search/?api=1&query=Zafoor+Clinic+Chennai"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Read More Reviews
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container form-wrap card">
+          <h2>Send Us a Message</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="contact-name">Name</label>
+                <input id="contact-name" name="name" type="text" required />
+                <small class="error" aria-live="polite"></small>
+              </div>
+              <div class="field">
+                <label for="contact-email">Email</label>
+                <input id="contact-email" name="email" type="email" required />
+                <small class="error" aria-live="polite"></small>
+              </div>
+              <div class="field field-full">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+                <small class="error" aria-live="polite"></small>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+            <p id="contact-status" class="form-status" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container premium-banner">
+          <p class="eyebrow">Quick Patient Support</p>
+          <h2>Need Help With Appointments or Services?</h2>
+          <p class="muted">
+            Our support team can guide you on appointments, specialist
+            selection, and clinic timing to make your visit smooth.
+          </p>
+          <div class="cta-group">
+            <a class="btn btn-primary" href="appointment.html">Book Appointment</a>
+            <a class="btn btn-secondary" href="services.html">View Services</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h2>Zafoor Clinic</h2>
+          <p>Your trusted neighborhood healthcare partner.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>+91 89403 99403</p>
+          <p>care@zafoorclinic.com</p>
+          <p> Wells St, Chennai, Tamil Nadu, India</p>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <p aria-label="Social media links">Facebook • Instagram • X</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>&copy; 2026 Zafoor Clinic. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/forms.js" defer></script>
+  </body>
+</html>
